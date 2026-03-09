@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IWNL ACADEMY — No Limit To Strength</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<!-- ══════════════════════════════════
+     HEADER
+══════════════════════════════════ -->
+<header class="site-header" id="top">
+  <a href="#top" class="header-logo">
+    <div class="logo-lockup">
+      <span class="logo-iwnl">IWNL</span>
+      <span class="logo-academy">ACADEMY</span>
+    </div>
+    <span class="logo-sub">I WILL NOT LOSE · NO LIMIT TO <em>STRENGTH</em></span>
+  </a>
+
+  <nav class="main-nav">
+    <a href="#coach"       class="nav-link">À propos de moi</a>
+    <a href="#specialites" class="nav-link">SPÉCIALITÉS</a>
+    <a href="#coaching"    class="nav-link">COACHING</a>
+    <a href="https://calendly.com/nolimitacad/30min" target="_blank" class="nav-cta">
+      <i data-lucide="calendar"></i> PRENDRE RDV
+    </a>
+  </nav>
+
+  <button class="burger" id="burger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu">
+  <button class="mob-close" id="mob-close">✕</button>
+  <a href="#coach"       class="mob-link" onclick="closeMobileMenu()"><i data-lucide="user"></i> À propos de mo</a>
+  <a href="#specialites" class="mob-link" onclick="closeMobileMenu()"><i data-lucide="dumbbell"></i> SPÉCIALITÉS</a>
+  <a href="#coaching"    class="mob-link" onclick="closeMobileMenu()"><i data-lucide="zap"></i> COACHING</a>
+  <a href="https://calendly.com/nolimitacad/30min" target="_blank" class="mob-cta">
+    <i data-lucide="calendar"></i> PRENDRE RDV
+  </a>
+</div>
+
+<!-- ══════════════════════════════════
+     HERO
+══════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-bg"><div class="hero-lines"></div></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow" data-reveal>
+      <i data-lucide="map-pin"></i>
+      STREET LIFTING x PRÉPARATION PHYSIQUE MULTI-SPORTS
+    </div>
+    <h1 class="hero-title" data-reveal>
+      <span>NO LIMIT</span>
+      <span>TO <em class="gold">STRENGTH</em></span>
+    </h1>
+    <p class="hero-desc" data-reveal>
+      Pour les athlètes, par un athlète
+    </p>
+    <div class="hero-btns" data-reveal>
+      <a href="https://calendly.com/nolimitacad/30min" target="_blank" class="btn-primary">
+        <i data-lucide="calendar-check"></i> RÉSERVER MON APPEL GRATUIT
+      </a>
+      <a href="#coach" class="btn-ghost">
+        DÉCOUVRIR <i data-lucide="arrow-down"></i>
+      </a>
+    </div>
+  </div>
+
+ 
+  <div class="hero-scroll">
+    <span>SCROLL</span>
+    <i data-lucide="chevrons-down" class="scroll-chevron"></i>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     COACH / À PROPOS
+══════════════════════════════════ -->
+<section class="coach-section" id="coach">
+  <div class="section-center">
+    <div class="section-eyebrow" data-reveal><i data-lucide="user-circle"></i> LE COACH</div>
+    <h2 class="section-title" data-reveal>QUI <span class="purple">SUIS-JE ?</span></h2>
+  </div>
+
+  <!-- BIO gauche — PHOTO droite (statique) -->
+  <div class="coach-layout">
+
+    <!-- BIO -->
+    <div class="coach-bio" data-reveal>
+      <div class="coach-name">Michael Ali Soeu</div><!-- ✏️ -->
+      <div class="coach-roles">
+        <span><i data-lucide="dumbbell"></i> Coach spécialisé en Street Lifting</span>
+        <span class="sep">·</span>
+        <span><i data-lucide="medal"></i> Préparateur physique</span>
+        <span class="sep">·</span>
+        <span><i data-lucide="zap"></i> Conditionnement physique spécialisé Hockey</span>
+      </div>
+
+      <p class="coach-intro-p">
+        <!-- ✏️ Ton texte d'introduction -->
+        Une performance exceptionnelle commence par un mental fort. Je suis Michael Ali Soeu, un passionné de street lifting et préparateur physique, dédié à aider les athlètes à repousser leurs limites. Avec une expérience concrète en tant que joueur de hockey.
+
+      <!-- PARCOURS SPORTIF -->
+      <div class="bio-block">
+        <div class="bio-block-header">
+          <i data-lucide="activity"></i>
+          <span class="bio-badge gold-badge">SPORTIF</span>
+          PARCOURS SPORTIF
+        </div>
+        <div class="bio-timeline">
+          <div class="bio-entry">
+            <div class="bio-year">2025</div>
+            <div class="bio-right">
+              <div class="bio-etitle">Anytime fitness Street lifting competition 2025</div>
+              <div class="bio-edesc">3ieme place dans la catégorie -80KG </div>
+            </div>
+          </div>
+          <div class="bio-entry">
+            <div class="bio-year">2010-2021</div>
+            <div class="bio-right">
+              <div class="bio-etitle">HOCKEY DE NIVEAU ELITE DURANT MA JEUNESSE</div>
+              <div class="bio-edesc">11 ans en tant que joueur élite.Expérience concrète en tant que joueur avec conditionnement physique spécialisé pour optimiser la performance sur glace.</div>
+            </div>
+          </div>
+    
+        </div>
+      </div>
+
+      <!-- FORMATION -->
+      <div class="bio-block">
+        <div class="bio-block-header">
+          <i data-lucide="graduation-cap"></i>
+          <span class="bio-badge purple-badge">ACADÉMIQUE</span>
+          FORMATION & PARCOURS SCOLAIRE
+        </div>
+        <div class="bio-timeline">
+          <div class="bio-entry">
+            <div class="bio-year">2026-2029</div>
+            <div class="bio-right">
+              <div class="bio-etitle">Diplôme D'ÉTUDES UNIVERSITAIRES</div>
+              <div class="bio-edesc">Baccalauréat en kinésiologie à l'université de Montréal</div>
+            </div>
+          </div>
+          <div class="bio-entry">
+            <div class="bio-year">2025</div>
+            <div class="bio-right">
+              <div class="bio-etitle">RCR/DEA</div>
+              <div class="bio-edesc">Certification croix rouge</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PHOTO droite — PAS sticky, statique -->
+    <div class="coach-photo-col" data-reveal>
+      <div class="coach-photo-frame">
+        <img src="img/mika.jpg" alt="Michael Ali Soeu" class="coach-photo-img">
+        <div class="photo-badge">Athlète et Coach IWNL ACADEMY</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     SPÉCIALITÉS
+══════════════════════════════════ -->
+<section class="specialites" id="specialites">
+  <div class="section-center">
+    <div class="section-eyebrow" data-reveal><i data-lucide="layers"></i> DOMAINES D'EXPERTISE</div>
+    <h2 class="section-title" data-reveal>TES OBJECTIFS.<br><span class="gold">MA MÉTHODE.</span></h2>
+  </div>
+
+  <div class="specs-grid">
+
+    <div class="spec-card" data-reveal>
+      <div class="spec-icon-wrap purple-icon"><i data-lucide="bar-chart-2"></i></div>
+      <div class="spec-cat">DISCIPLINE PRINCIPALE</div>
+      <div class="spec-name">STREET LIFTING</div>
+      <div class="spec-desc">
+        Muscle up ,traction, dips,squat — la force au poids du corps poussée à l'extrême.
+        Périodisation rigoureuse, gestion du volume et pics de performance pour compétitions ou records.
+      </div>
+      <div class="spec-tags">
+        <span>Muscle-Up lestés</span><span>Traction lestés</span><span>Dips lestés</span><span>Squat</span>
+      </div>
+    </div>
+
+    <div class="spec-card" data-reveal>
+      <div class="spec-icon-wrap gold-icon"><i data-lucide="dumbbell"></i></div>
+      <div class="spec-cat">SPORTS DE FORCE</div>
+      <div class="spec-name">FORCE ATHLÉTIQUE<br>aka "POWERLIFTING"</div>
+      <div class="spec-desc">
+        Squat, bench, deadlift — développer une force maximale avec des cycles de programmation éprouvés.
+        Préparation aux compétitions et progression structurée semaine après semaine.
+      </div>
+      <div class="spec-tags">
+        <span>Powerlifting</span><span>Force Max</span><span>Périodisation</span><span>Compétition</span>
+      </div>
+    </div>
+
+    <div class="spec-card" data-reveal>
+      <div class="spec-icon-wrap purple-icon"><i data-lucide="circle-dot"></i></div>
+      <div class="spec-cat">SPORTS COLLECTIFS</div>
+      <div class="spec-name">SOCCER</div>
+      <div class="spec-desc">
+        Endurance, accélération, puissance dans le duel et gestion des charges sur toute une saison complète.
+      </div>
+    </div>
+
+    <div class="spec-card" data-reveal>
+      <div class="spec-icon-wrap gold-icon"><i data-lucide="snowflake"></i></div>
+      <div class="spec-cat">SPORTS COLLECTIFS</div>
+      <div class="spec-name">HOCKEY</div>
+      <div class="spec-desc">
+        Force sur glace, explosivité latérale, résistance à la fatigue. Prépa hors-glace pensée pour le hockey.
+      </div>
+    </div>
+
+    <div class="spec-card" data-reveal>
+      <div class="spec-icon-wrap purple-icon"><i data-lucide="flag"></i></div>
+      <div class="spec-cat">SPORTS COLLECTIFS</div>
+      <div class="spec-name">FLAG FOOTBALL</div>
+      <div class="spec-desc">
+        Vitesse de réaction, puissance en sprint court, agilité latérale et endurance spécifique au flag.
+      </div>
+    </div>
+
+    <div class="spec-card spec-card--open" data-reveal>
+      <div class="spec-icon-wrap gold-icon open-icon"><i data-lucide="plus-circle"></i></div>
+      <div class="spec-name-sm">TON SPORT N'EST PAS LISTÉ ?</div>
+      <div class="spec-desc-sm">La préparation physique est universelle. On adapte les principes à n'importe quelle discipline.</div>
+      <a href="https://calendly.com/nolimitacad/30min" target="_blank" class="btn-primary btn-sm">
+        <i data-lucide="message-circle"></i> PARLER DE TON PROJET
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span><i data-lucide="zap"></i> STREET LIFTING</span><span class="dot">·</span>
+    <span><i data-lucide="dumbbell"></i> POWERLIFTING</span><span class="dot">·</span>
+    <span><i data-lucide="circle-dot"></i> SOCCER</span><span class="dot">·</span>
+    <span><i data-lucide="snowflake"></i> HOCKEY</span><span class="dot">·</span>
+    <span><i data-lucide="flag"></i> FLAG FOOTBALL</span><span class="dot">·</span>
+    <span><i data-lucide="trending-up"></i> FORCE ATHLÉTIQUE</span><span class="dot">·</span>
+    <span><i data-lucide="shield"></i> I WILL NOT LOSE</span><span class="dot">·</span>
+    <span><i data-lucide="zap"></i> STREET LIFTING</span><span class="dot">·</span>
+    <span><i data-lucide="dumbbell"></i> POWERLIFTING</span><span class="dot">·</span>
+    <span><i data-lucide="circle-dot"></i> SOCCER</span><span class="dot">·</span>
+    <span><i data-lucide="snowflake"></i> HOCKEY</span><span class="dot">·</span>
+    <span><i data-lucide="flag"></i> FLAG FOOTBALL</span><span class="dot">·</span>
+    <span><i data-lucide="trending-up"></i> FORCE ATHLÉTIQUE</span><span class="dot">·</span>
+    <span><i data-lucide="shield"></i> I WILL NOT LOSE</span><span class="dot">·</span>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     COACHING / OFFRE
+══════════════════════════════════ -->
+<section class="coaching-section" id="coaching">
+  <div class="section-center">
+    <div class="section-eyebrow" data-reveal><i data-lucide="zap"></i> SUIVI À DISTANCE</div>
+    <h2 class="section-title" data-reveal>
+      UN COACH.<br><span class="purple">TON PROGRAMME.</span><br>AUCUNE LIMITE.
+    </h2>
+    <p class="section-intro" data-reveal>
+      Que tu vises le podium en street lifting, un PR en powerlifting, ou la meilleure condition physique
+      de ta carrière sportive — l'IWNL Academy te propose un suivi sur mesure, 100% à distance.
+    </p>
+  </div>
+
+  <div class="avantages-grid">
+    <div class="avantage" data-reveal>
+      <div class="av-icon purple-icon"><i data-lucide="clipboard-list"></i></div>
+      <div class="av-title">PROGRAMME 100% PERSONNALISÉ</div>
+      <div class="av-desc">Construit autour de toi — ton niveau, ton équipement, tes horaires, tes objectifs. Aucun template générique.</div>
+    </div>
+    <div class="avantage" data-reveal>
+      <div class="av-icon gold-icon"><i data-lucide="refresh-cw"></i></div>
+      <div class="av-title">SUIVI HEBDOMADAIRE</div>
+      <div class="av-desc">Retours sur tes séances, ajustements en temps réel, analyses vidéo de ta technique. Le plan évolue avec toi.</div>
+    </div>
+    <div class="avantage" data-reveal>
+      <div class="av-icon purple-icon"><i data-lucide="bar-chart-2"></i></div>
+      <div class="av-title">SPÉCIALISATION STREET LIFTING</div>
+      <div class="av-desc">Tractions lestées, dips, muscle-ups, force relative — une expertise pointue au service de ta performance.</div>
+    </div>
+    <div class="avantage" data-reveal>
+      <div class="av-icon gold-icon"><i data-lucide="layers"></i></div>
+      <div class="av-title">PRÉPA MULTI-SPORTS</div>
+      <div class="av-desc">Soccer, hockey, flag football, powerlifting — les principes de force et de conditionnement adaptés à ton sport.</div>
+    </div>
+    <div class="avantage" data-reveal>
+      <div class="av-icon purple-icon"><i data-lucide="wifi"></i></div>
+      <div class="av-title">ACCESSIBILITÉ TOTALE</div>
+      <div class="av-desc">Parc, salle, domicile — peu importe où tu t'entraînes. Le coaching s'adapte à tes conditions réelles.</div>
+    </div>
+    <div class="avantage" data-reveal>
+      <div class="av-icon gold-icon"><i data-lucide="unlock"></i></div>
+      <div class="av-title">SANS ENGAGEMENT</div>
+      <div class="av-desc">Commence par un appel découverte gratuit. Tu restes parce que ça fonctionne, pas parce que tu y es forcé.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     CTA FINAL
+══════════════════════════════════ -->
+<section class="cta-section">
+  <div class="cta-inner" data-reveal>
+    <div class="cta-icon"><i data-lucide="rocket"></i></div>
+    <div class="cta-kicker">PRÊT ?</div>
+    <div class="cta-headline">PASSE AU<br><span class="gold">NIVEAU SUPÉRIEUR</span></div>
+    <p class="cta-sub">
+      Réserve ton appel découverte gratuit de 30 minutes. On analyse ton profil,
+      tes objectifs, et on voit comment t'amener là où tu veux être.
+    </p>
+    <a href="https://calendly.com/nolimitacad/30min" target="_blank" class="btn-primary btn-large">
+      <i data-lucide="calendar-check"></i> RÉSERVER MON APPEL GRATUIT
+    </a>
+    <div class="cta-note">
+      <i data-lucide="clock"></i> 30 min &nbsp;·&nbsp;
+      <i data-lucide="lock"></i> Sans engagement &nbsp;·&nbsp;
+      <i data-lucide="video"></i> Via Calendly
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     FOOTER
+══════════════════════════════════ -->
+<footer class="site-footer">
+  <div class="footer-logo">
+    <span class="logo-iwnl">IWNL</span>
+    <span class="logo-academy">ACADEMY</span>
+  </div>
+  <div class="footer-tagline">I WILL NOT LOSE · NO LIMIT TO STRENGTH</div>
+  <div class="footer-links">
+    <a href="#coach"><i data-lucide="user"></i> Coach</a>
+    <a href="#specialites"><i data-lucide="dumbbell"></i> Spécialités</a>
+    <a href="#coaching"><i data-lucide="zap"></i> Coaching</a>
+    <a href="https://calendly.com/nolimitacad/30min" target="_blank">
+      <i data-lucide="calendar"></i> Prendre RDV
+    </a>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
